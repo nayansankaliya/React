@@ -1,0 +1,13 @@
+
+.kg-item {
+  background-color: silver;
+}
+
+.kg-span {
+  font-weight: 500;
+  color: rgb(0, 0, 0);
+}
+
+.button {
+  float: right;
+}
