@@ -34,6 +34,7 @@ function AddTodo({ onNewItem }) {
             placeholder="Enter Todo Here"
             value={todoName}
             onChange={handleNameChange}
+            className="form-control"
           />
         </div>
         <div className="col-4">
@@ -41,6 +42,7 @@ function AddTodo({ onNewItem }) {
             type="date"
             value={dueDate}
             onChange={handleDateChange}
+            className="form-control"
           />
         </div>
         <div className="col-2">
