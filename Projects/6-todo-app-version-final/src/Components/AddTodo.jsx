@@ -15,7 +15,7 @@ function AddTodo({ onNewItem }) {
 
   const handleAddButtonClicked = () => {
     if (!todoName.trim() || !dueDate.trim()) {
-      setErrorMessage(" Both Todo name and Due Date are required.");
+      setErrorMessage(" Both Todo Name and Date are required.");
       return;
     }
 
