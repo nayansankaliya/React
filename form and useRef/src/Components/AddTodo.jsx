@@ -22,10 +22,11 @@ function AddTodo({ onNewItem }) {
             type="text"
             ref={todoNameElement}
             placeholder="Enter Todo Here"
+            className="form-control"
           />
         </div>
         <div className="col-4">
-          <input type="date" ref={dueDateElement} />
+          <input type="date" ref={dueDateElement} className="form-control" />
         </div>
         <div className="col-2">
           <button type="submit" className="btn btn-success kg-button">
