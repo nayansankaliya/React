@@ -1,4 +1,3 @@
-
 import styles from "./AppName.module.css";
 
 function AppName() {
