@@ -1,7 +1,7 @@
-import AppName from "./components/AppName";
-import AddTodo from "./components/AddTodo";
-import TodoItems from "./components/TodoItems";
-import WelcomeMessage from "./components/WelcomeMessage";
+import AppName from "./Components/AppName";
+import AddTodo from "./Components/AddTodo";
+import TodoItems from "./Components/TodoItems";
+import WelcomeMessage from "./Components/WelcomeMessage";
 import "./App.css";
 import { useState } from "react";
 
